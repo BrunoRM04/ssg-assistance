@@ -111,7 +111,7 @@ El archivo database.sql incluye:
 - Tablas de usuarios, campañas, contactos, gestiones, resultados, snapshots.
 - Gestiones de ejemplo para probar las métricas
 
-## Mejoras o sectores dond estuve "flojo"
+## Mejoras o sectores donde estuve "flojo"
 - Exportación a PDF implementada manualmente (exportar_pdf.php). Recomendable para mi mismo a futuro utilizar o usar FPDF o DOMPDF.
 - Login implementado con usuario fijo (no realicé usuarios múltiples por miedo a no llegar al tiempo estimado).
 - Frontend en general básicas, se puede realizar una mejor estrucutra, no quise utilizar librerias externas para tratar de hacerlo lo más órganico posible, pero me preocupé más en el backend (se pueden reforzar).
